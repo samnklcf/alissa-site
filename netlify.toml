@@ -17,6 +17,17 @@
   [headers.values]
     Cache-Control = "public, max-age=3600, must-revalidate"
 
+# Page Recherche servie depuis /recherche/index.html : cache court, revalidation
+[[headers]]
+  for = "/recherche/"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/recherche/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
 # Assets immuables : cache long
 [[headers]]
   for = "/assets/img/*"

@@ -20,7 +20,14 @@ ErrorDocument 404 /404.html
   # Ancien domaine -> nouveau domaine (conserve le référencement acquis)
   RewriteCond %{HTTP_HOST} ^(www\.)?alissa-ia\.ga$ [NC]
   RewriteRule ^(.*)$ https://alissaia.com/$1 [L,R=301]
+
+  # Page Recherche : URL courte avec slash final (/recherche/)
+  RewriteRule ^recherche$ /recherche/ [L,R=301]
+  RewriteRule ^recherche\.html$ /recherche/ [L,R=301]
 </IfModule>
+
+# Sert /recherche/ depuis recherche/index.html
+DirectoryIndex index.html
 
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/ld+json text/plain

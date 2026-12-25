@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
 
+# Page Recherche (contenu public)
+Allow: /recherche/
+
 # Moteurs de recherche IA / génératifs : autorisés (GEO)
 User-agent: GPTBot
 Allow: /

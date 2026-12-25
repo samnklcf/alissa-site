@@ -6,6 +6,7 @@
 - [Accueil](https://alissaia.com/): présentation, chiffres clés, expertises
 - [Expertises](https://alissaia.com/expertises.html): digitalisation, conseil, IA appliquée, formation, agents IA WhatsApp
 - [Produits](https://alissaia.com/produits.html): WAxion AI (agent commercial WhatsApp pour e-commerçants), Alissa School (plateforme éducative IA, collège-lycée)
+- [Recherche](https://alissaia.com/recherche/): Alissa Research, pôle de recherche et développement d'Alissa IA à Libreville. Trois axes : IA pour l'apprentissage en Afrique francophone, langues gabonaises et dataset fang–français, IA de confiance pour les institutions et le droit gabonais. Premier résultat : le lexique fang numérisé (11 605 entrées, 8 235 fang–français, 3 016 français–fang, 28 pages de grammaire, plus de 20 000 exemples d'entraînement).
 - [Réalisations](https://alissaia.com/realisations.html): agents IA FPBG et Direction Générale de la Statistique ; site CNMAG ; Sikolia ; créateur de livres pour enfants IA
 - [À propos](https://alissaia.com/a-propos.html): histoire, valeurs, équipe (fondateur et CEO : Samuel Nkenke Eyebe)
 - [FAQ](https://alissaia.com/faq.html): questions fréquentes
